@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var h=(location.hash||'').slice(1);if(h.indexOf('go-')!==0)return;var p=h.slice(3).split('--');if(!/^[a-z0-9]+$/.test(p[0]))return;var t=(p[0]==='404'?'404':p[0])+'.html'+(p[1]&&/^[A-Za-z0-9-]+$/.test(p[1])?'#'+p[1]:'');location.replace(t);})();</script>
+<script>(function(){var ok=false;try{ok=localStorage.getItem('gp-beta')==='1';}catch(e){}try{ok=ok||sessionStorage.getItem('gp-beta')==='1';}catch(e){}if(!ok)document.documentElement.className+=' gp-locked';})();</script>
+<style>html.gp-locked body>*:not(#gp-lock){display:none!important}#gp-lock{position:fixed;inset:0;z-index:9999;background:#F6F2EA;display:flex;align-items:center;justify-content:center;padding:24px;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;color:#22302B}#gp-lock form{width:100%;max-width:360px;text-align:center}#gp-lock img{width:64px;height:64px}#gp-lock h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:28px;margin:12px 0 6px;color:#4B594D}#gp-lock p{margin:0 0 20px;font-size:15px;color:#56625B}#gp-lock label{position:absolute;left:-9999px}#gp-lock input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:13px 16px;border:1px solid #7D9183;border-radius:2px;background:#FBF8F2;color:#22302B}#gp-lock button{margin-top:12px;width:100%;font:inherit;font-size:15px;letter-spacing:.06em;padding:14px;border:none;border-radius:2px;background:#4B594D;color:#F6F2EA;cursor:pointer;min-height:44px}#gp-lock .err{color:#8A3B2E;font-size:14px;margin-top:10px;min-height:20px}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI policy · Gentle Pivot</title>
+<link rel="icon" href="img/logo-96.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,50,0;1,9..144,300..600,50,0&amp;family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#1A2723}
+a{color:#4B594D}a:hover{color:#3C473E}
+
+html{scroll-padding-top:110px}
+@media (max-width:699px){.gp-sticky{position:static!important}html{scroll-padding-top:0}}
+footer input::placeholder{color:rgba(246,242,234,0.65)}
+@media (max-width:699px){.gp-nav{justify-content:center!important;text-align:center}.gp-links{justify-content:center!important;gap:8px 18px!important}.gp-links>a{white-space:nowrap}.gp-links>a[href*="tidycal"]{display:none!important}.gp-links>a[aria-current]{border-bottom:none!important}}
+@media (max-width:359px){.gp-links{gap:8px 12px!important}}
+@media (max-width:600px){
+.gp-root{font-size:16px!important}
+[style*="font-size: 34px"],[style*="font-size: clamp(34px"]{font-size:28px!important}
+[style*="font-size: 32px"],[style*="font-size: 30px"]{font-size:24px!important}
+[style*="font-size: 28px"]{font-size:22px!important}
+[style*="font-size: 24px"]{font-size:20px!important}
+[style*="font-size: 22px"]{font-size:18px!important}
+[style*="font-size: 20px"],[style*="font-size: 19px"]{font-size:17px!important}
+[style*="font-size: 18px"],[style*="font-size: 17px"]{font-size:16px!important}
+[style*="font-size: 80px"]{font-size:60px!important}
+[style*="font-size: clamp(44px"]{font-size:36px!important}
+[style*="font-size: clamp(36px"]{font-size:30px!important}
+[style*="font-size: clamp(30px"],[style*="font-size: clamp(28px"]{font-size:25px!important}
+[style*="font-size: clamp(24px"]{font-size:22px!important}
+}
+
+</style>
+
+<style>a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #4B594D;outline-offset:3px}footer :focus-visible,[style*="background: #4B594D"] :focus-visible{outline-color:#F6F2EA}</style>
+</head>
+<body>
+
+
+<div class=" gp-root" style="background: #F6F2EA; color: #22302B; font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; font-weight: 400; font-size: 17px; line-height: 1.55">
+
+<header class="gp-sticky" style="position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #E0D5C4; background: #F6F2EA">
+<nav aria-label="Main" class="gp-nav" style="max-width: 1200px; margin: 0 auto; padding: 22px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" data-page="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #22302B">
+<img src="img/logo-96.png" alt="" width="46" height="46" style="display: block; width: 46px; height: 46px">
+<span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 26px; font-weight: 500; letter-spacing: 0.02em">gentle pivot</span>
+</a>
+<div class="gp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-size: 14px; font-weight: 400; letter-spacing: 0.06em">
+<a href="index.html" data-page="index.html" style="color: #22302B; text-decoration: none; padding: 10px 0">home</a>
+<a href="about.html" data-page="about.html" style="color: #22302B; text-decoration: none; padding: 10px 0">about</a>
+<a href="work.html" data-page="work.html" style="color: #22302B; text-decoration: none; padding: 10px 0">work with me</a>
+<a href="resources.html" data-page="resources.html" style="color: #22302B; text-decoration: none; padding: 10px 0">resources</a>
+<a href="https://tidycal.com/gentlepivot/connection20261201132722" style="background: #4B594D; color: #F6F2EA; text-decoration: none; padding: 12px 24px; border-radius: 2px; font-weight: 400">book a connection call</a>
+</div>
+</nav>
+</header>
+
+<main id="top">
+<section aria-labelledby="legal-h" style="max-width: 960px; margin: 0 auto; padding: clamp(64px, 9vw, 120px) clamp(20px, 5vw, 64px)">
+<h1 id="legal-h" style="margin: 0 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(44px, 5vw, 64px); line-height: 1.05; color: #4B594D">AI policy</h1>
+<p style="margin: 0 0 32px; font-size: 14px; letter-spacing: 0.06em; color: #56625B">last updated December 1, 2026</p>
+<p style="margin: 0 0 14px">An AI policy explains whether and how a business uses artificial intelligence (AI), what it won’t use AI for, and how your information is handled along the way.</p>
+<p style="margin: 0 0 14px">This policy explains how Gentle Pivot Coaching &amp; Consulting (“Gentle Pivot”) uses AI. If anything here is unclear, please email <a href="mailto:hello@mygentlepivot.com">hello@mygentlepivot.com</a>.</p>
+<h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">how Gentle Pivot uses AI</h2>
+<p style="margin: 0 0 14px">Gentle Pivot uses AI for design, formatting, limited writing support, and spell checking. Everything Gentle Pivot publishes or sends, whether or not it has been edited with AI, gets a final review and is in the founder’s own words. Gentle Pivot does not use AI to do its thinking; that part stays with the founder. Gentle Pivot began in a set of composition notebooks.</p>
+<p style="margin: 0 0 14px">Gentle Pivot also uses AI to support systems design, coding, scripting, management, and troubleshooting. For example, when you sign up for the newsletter or request free tools, a Google Apps Script built with AI’s help processes your information and sends the email automatically. The script itself is not AI, and it does not send your information to an AI tool. The intention behind this use of AI is to let routine admin work run smoothly and automatically, so that time, energy, and attention go to designing tools and coaching.</p>
+<p style="margin: 0 0 14px">The services Gentle Pivot uses, including those with built-in AI features, are listed to the best of Gentle Pivot’s knowledge in the privacy policy, under “<a href="privacy.html#who-else" data-page="privacy.html#who-else">who else handles your information</a>.” Services used for sessions, bookings, and payments are listed on the <a href="policies.html#client-info" data-page="policies.html#client-info">policies page</a>.</p>
+<h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">what Gentle Pivot does not use AI for</h2>
+<p style="margin: 0 0 14px">Gentle Pivot does not use AI to:</p>
+<ul style="margin: 0 0 14px; padding-left: 22px"><li style="margin: 0 0 8px">Coach you. Coaching and strategy sessions are always with a person.</li><li style="margin: 0 0 8px">Make decisions about you, such as whether to work together or what to recommend.</li><li style="margin: 0 0 8px">Write, reword, or invent testimonials.</li></ul>
+<h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">how AI output is reviewed</h2>
+<p style="margin: 0 0 14px">AI output is always treated as a draft. Gentle Pivot’s founder is a good writer and editor who enjoys that work and finds AI’s voice dead and robotic, funnily enough. Before anything AI helped with is published or sent, Gentle Pivot reads it, checks its facts, links, and sources, and changes or discards whatever isn’t right. Gentle Pivot values critical thinking. AI tools can repeat the biases in the information they learn from, so that review includes looking for assumptions about who people are or what they should want. Gentle Pivot remains responsible for all of its work, including anything AI helped make.</p>
+<h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">sessions and recordings</h2>
+<p style="margin: 0 0 14px">Gentle Pivot does not use AI note-takers in sessions. Sessions are not recorded unless you ask. If you ask Gentle Pivot to record a session, the recording is sent to you and stored in Gentle Pivot’s Google Drive. You may also choose to record a session on your end if functionality allows. Recordings are kept for no more than six months, and Gentle Pivot will delete one sooner if you ask.</p>
+<h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">changes to this policy</h2>
+<p style="margin: 0 0 14px">Gentle Pivot may update this AI policy from time to time. The updated version will be posted here with a new date at the top.</p>
+<h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">further reading</h2>
+<p style="margin: 0 0 14px">For a thoughtful take on keeping AI in its place, Gentle Pivot recommends the work of <a href="https://calnewport.com/">Cal Newport</a>.</p>
+<h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">contact</h2>
+<p style="margin: 0 0 14px">If you have any questions about this page, please email <a href="mailto:hello@mygentlepivot.com">hello@mygentlepivot.com</a>. Gentle Pivot Coaching &amp; Consulting is based in Brooklyn, New York.</p>
+</section>
+</main>
+
+<footer style="background: #1A2723; color: #F6F2EA; width: 100%">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px clamp(20px, 5vw, 64px) 48px; display: flex; flex-wrap: wrap; gap: 40px 80px; justify-content: space-between">
+<div style="flex: 1 1 260px; min-width: 0; max-width: 380px">
+<div style="display: flex; align-items: center; gap: 12px; margin: 0 0 14px"><img src="img/logo-96.png" alt="" width="44" height="44" style="display: block; width: 44px; height: 44px"><p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 28px; font-weight: 400">gentle pivot</p></div>
+<p style="margin: 0; font-size: 15px; color: #E7ECE7">A coaching practice for those of us who are ready to design a softer path to success.</p>
+</div>
+<form data-gp="newsletter" style="flex: 1 1 340px; min-width: 0; max-width: 520px" action="#"><input type="text" name="gp_hp_trap" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
+
+<label for="email-f" style="display: block; margin: 0 0 12px; font-size: 15px; color: #E7ECE7">Sign up to get a copy of <i>small pivots</i>, my seasonal newsletter intended to bring more gentleness to your inbox. Unsubscribe at any time.</label><div style="display: flex; flex-wrap: wrap; gap: 10px">
+<input id="email-f" type="email" autocomplete="email" aria-label="Email" placeholder="you@example.com" style="flex: 1 1 200px; min-width: 0; font: inherit; font-size: 15px; padding: 13px 16px; border: 1px solid rgba(246,242,234,0.45); border-radius: 2px; background: rgba(246,242,234,0.1); color: #F6F2EA">
+<button type="submit" style="font: inherit; font-size: 15px; font-weight: 400; letter-spacing: 0.06em; padding: 13px 24px; border: 1px solid #F6F2EA; border-radius: 2px; background: #F6F2EA; color: #4B594D; cursor: pointer">sign up</button>
+</div>
+<p role="status" aria-live="polite" style="min-height: 1.4em; margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: #E7ECE7"></p>
+</form>
+</div>
+<div style="border-top: 1px solid rgba(246,242,234,0.2)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px clamp(20px, 5vw, 64px) 30px; display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; font-size: 13px; color: #E7ECE7">
+<span>© Gentle Pivot Coaching &amp; Consulting 2026</span>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a href="index.html" data-page="index.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">home</a>
+<a href="about.html" data-page="about.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">about</a>
+<a href="work.html" data-page="work.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">work with me</a>
+<a href="resources.html" data-page="resources.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">resources</a>
+<a href="policies.html" data-page="policies.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">policies</a>
+<a href="privacy.html" data-page="privacy.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">privacy + terms</a>
+<a href="mailto:hello@mygentlepivot.com" style="color: #E7ECE7; display: inline-block; padding: 12px 0">contact</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+
+<script>
+var TOOLS_URL="";
+document.querySelectorAll('form[data-gp]').forEach(function(f){var busy=false,done=false,kind=f.getAttribute('data-gp');f.addEventListener('submit',function(e){e.preventDefault();if(busy||done)return;var inp=f.querySelector('input[type=email]'),msg=f.querySelector('[role=status]'),em=((inp&&inp.value)||'').trim();
+function say(t){if(msg)msg.textContent=t;}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){say('Please enter a valid email address.');if(inp)inp.focus();return;}
+var hp=f.querySelector('input[name="gp_hp_trap"]');
+if(kind==='tools'){var picked=Array.prototype.slice.call(f.querySelectorAll('input[name="tools"]:checked')).map(function(c){return c.value;});if(!picked.length){say('Please choose at least one tool.');return;}
+var URL=TOOLS_URL;if(hp&&hp.value){done=true;say('Thank you. Your tools are on their way to your inbox.');return;}
+if(!/^https:\/\//.test(URL)){say('This form isn’t connected yet. It’ll be connected once the site launches.');return;}
+busy=true;say('Sending...');var body=new URLSearchParams({form:'tools',email:em,page:location.pathname});picked.forEach(function(v){body.append('tools',v);});var nl=f.querySelector('input[name="newsletter"]');if(nl&&nl.checked)body.append('newsletter',nl.value||'yes');
+fetch(URL,{method:'POST',body:body}).then(function(r){return r.json();}).then(function(d){busy=false;if(d&&d.ok){done=true;say('Thank you. Your tools are on their way to your inbox.');}else{say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');}},function(){busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});return;}
+if(hp&&hp.value){done=true;var r0=inp&&inp.parentNode;if(r0)r0.style.display='none';say('You’re on the list. Thank you for being here.');return;}
+if(!/^https:\/\//.test(TOOLS_URL)){say('Sign-ups will open when the site launches.');return;}
+busy=true;say('Signing you up...');
+fetch(TOOLS_URL,{method:'POST',body:new URLSearchParams({form:'newsletter',email:em,page:location.pathname})}).then(function(r){return r.json();}).then(function(d){busy=false;if(!(d&&d.ok)){say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');return;}done=true;var row=inp&&inp.parentNode;if(row)row.style.display='none';say('You’re on the list. Thank you for being here.');},function(){busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});});});
+</script>
+<script>
+
+(function(){var h=document.querySelector('header.gp-sticky');if(!h)return;var rm=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+h.style.transition=rm?'none':'transform .3s ease';var last=scrollY||0,hid=false;function set(v){if(v===hid)return;hid=v;h.style.transform=v?'translateY(-100%)':'';}
+addEventListener('scroll',function(){var y=scrollY||0;if(y<120)set(false);else if(y>last+6)set(true);else if(y<last-6)set(false);last=y;},{passive:true});
+addEventListener('mousemove',function(e){if(e.clientY<90)set(false);});document.addEventListener('focusin',function(e){if(h.contains(e.target))set(false);});})();
+
+</script>
+<script>(function(){if(document.documentElement.className.indexOf('gp-locked')<0)return;var H='c3f4bc91980ece795261282891812c948fd6344f4a60608a0a5809e4a430bf1d';
+var d=document.createElement('div');d.id='gp-lock';d.innerHTML='<form><img src="img/logo-96.png" alt=""><h1>gentle pivot</h1><p>This preview is password protected.</p><label for="gp-pw">Password</label><input id="gp-pw" type="password" autocomplete="current-password" placeholder="password"><button type="submit">enter</button><div class="err" role="alert"></div></form>';
+document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('input'),e=d.querySelector('.err');i.focus();
+function hex(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('')}
+f.addEventListener('submit',function(ev){ev.preventDefault();var v=i.value.trim();
+var done=function(ok){if(ok){try{localStorage.setItem('gp-beta','1')}catch(x){}try{sessionStorage.setItem('gp-beta','1')}catch(x){}document.documentElement.className=document.documentElement.className.replace(' gp-locked','');d.remove();}else{e.textContent='That password didn’t work. Try again.';i.select();}};
+try{crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)).then(function(b){done(hex(b)===H)},function(){done(false)})}catch(x){done(false)}});})();</script>
+</body>
+</html>

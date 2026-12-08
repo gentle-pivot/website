@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var h=(location.hash||'').slice(1);if(h.indexOf('go-')!==0)return;var p=h.slice(3).split('--');if(!/^[a-z0-9]+$/.test(p[0]))return;var t=(p[0]==='404'?'404':p[0])+'.html'+(p[1]&&/^[A-Za-z0-9-]+$/.test(p[1])?'#'+p[1]:'');location.replace(t);})();</script>
+<script>(function(){var ok=false;try{ok=localStorage.getItem('gp-beta')==='1';}catch(e){}try{ok=ok||sessionStorage.getItem('gp-beta')==='1';}catch(e){}if(!ok)document.documentElement.className+=' gp-locked';})();</script>
+<style>html.gp-locked body>*:not(#gp-lock){display:none!important}#gp-lock{position:fixed;inset:0;z-index:9999;background:#F6F2EA;display:flex;align-items:center;justify-content:center;padding:24px;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;color:#22302B}#gp-lock form{width:100%;max-width:360px;text-align:center}#gp-lock img{width:64px;height:64px}#gp-lock h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:28px;margin:12px 0 6px;color:#4B594D}#gp-lock p{margin:0 0 20px;font-size:15px;color:#56625B}#gp-lock label{position:absolute;left:-9999px}#gp-lock input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:13px 16px;border:1px solid #7D9183;border-radius:2px;background:#FBF8F2;color:#22302B}#gp-lock button{margin-top:12px;width:100%;font:inherit;font-size:15px;letter-spacing:.06em;padding:14px;border:none;border-radius:2px;background:#4B594D;color:#F6F2EA;cursor:pointer;min-height:44px}#gp-lock .err{color:#8A3B2E;font-size:14px;margin-top:10px;min-height:20px}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>work with me · Gentle Pivot</title>
+<link rel="icon" href="img/logo-96.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,50,0;1,9..144,300..600,50,0&amp;family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+<style>
+.gp-wave{background:linear-gradient(180deg,#F6F2EA 0%,#F6F2EA 10%,#F0E9DD 18%,#DEDFD5 32%,#F6F2EA 47%,#F6F2EA 52%,#F0E9DD 82%,#DEDFD5 100%)}
+body{margin:0;background:#1A2723}
+a{color:#4B594D}a:hover{color:#3C473E}
+summary{cursor:pointer}
+summary::-webkit-details-marker{display:none}
+@media (max-width:900px){.faq-face{display:none!important}}
+
+html{scroll-padding-top:110px}
+@media (max-width:699px){.gp-sticky{position:static!important}html{scroll-padding-top:0}}
+.vibe-list{list-style:none;counter-reset:vibe;padding:0;margin:36px 0 0}
+.vibe-list>li{counter-increment:vibe;position:relative;padding-left:60px;margin:0 0 26px}
+.vibe-list>li:last-child{margin-bottom:0}
+.vibe-list>li::before{content:counter(vibe);position:absolute;left:0;top:-2px;width:38px;height:38px;box-sizing:border-box;border:1px solid #A9BBAE;border-radius:50%;background:#F6F2EA;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;font-size:18px;line-height:1;color:#4B594D}
+@media (max-width:600px){.vibe-list>li{padding-left:50px}.vibe-list>li::before{width:34px;height:34px;font-size:16px}}
+footer input::placeholder{color:rgba(246,242,234,0.65)}
+@media (max-width:699px){.gp-nav{justify-content:center!important;text-align:center}.gp-links{justify-content:center!important;gap:8px 18px!important}.gp-links>a{white-space:nowrap}.gp-links>a[href*="tidycal"]{display:none!important}.gp-links>a[aria-current]{border-bottom:none!important}}
+@media (max-width:359px){.gp-links{gap:8px 12px!important}}
+@media (max-width:600px){
+.gp-root{font-size:16px!important}
+[style*="font-size: 34px"],[style*="font-size: clamp(34px"]{font-size:28px!important}
+[style*="font-size: 32px"],[style*="font-size: 30px"]{font-size:24px!important}
+[style*="font-size: 28px"]{font-size:22px!important}
+[style*="font-size: 24px"]{font-size:20px!important}
+[style*="font-size: 22px"]{font-size:18px!important}
+[style*="font-size: 20px"],[style*="font-size: 19px"]{font-size:17px!important}
+[style*="font-size: 18px"],[style*="font-size: 17px"]{font-size:16px!important}
+[style*="font-size: 80px"]{font-size:60px!important}
+[style*="font-size: clamp(44px"]{font-size:36px!important}
+[style*="font-size: clamp(36px"]{font-size:30px!important}
+[style*="font-size: clamp(30px"],[style*="font-size: clamp(28px"]{font-size:25px!important}
+[style*="font-size: clamp(24px"]{font-size:22px!important}
+}
+
+</style>
+
+<style>a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #4B594D;outline-offset:3px}footer :focus-visible,[style*="background: #4B594D"] :focus-visible{outline-color:#F6F2EA}</style>
+</head>
+<body>
+
+
+<div class=" gp-root" style="background: #F6F2EA; color: #22302B; font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; font-weight: 400; font-size: 17px; line-height: 1.55">
+
+<header class="gp-sticky" style="position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #E0D5C4; background: #F6F2EA">
+<nav aria-label="Main" class="gp-nav" style="max-width: 1200px; margin: 0 auto; padding: 22px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" data-page="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #22302B">
+<img src="img/logo-96.png" alt="" width="46" height="46" style="display: block; width: 46px; height: 46px">
+<span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 26px; font-weight: 500; letter-spacing: 0.02em">gentle pivot</span>
+</a>
+<div class="gp-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-size: 14px; font-weight: 400; letter-spacing: 0.06em">
+<a href="index.html" data-page="index.html" style="color: #22302B; text-decoration: none; padding: 10px 0">home</a>
+<a href="about.html" data-page="about.html" style="color: #22302B; text-decoration: none; padding: 10px 0">about</a>
+<a href="work.html" data-page="work.html" aria-current="page" style="color: #22302B; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #7D9183">work with me</a>
+<a href="resources.html" data-page="resources.html" style="color: #22302B; text-decoration: none; padding: 10px 0">resources</a>
+<a href="https://tidycal.com/gentlepivot/connection20261201132722" style="background: #4B594D; color: #F6F2EA; text-decoration: none; padding: 12px 24px; border-radius: 2px; font-weight: 400">book a connection call</a>
+</div>
+</nav>
+</header>
+
+<main id="top" class="gp-wave">
+
+
+
+<section aria-labelledby="work-h" style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 9vw, 120px) clamp(20px, 5vw, 64px) clamp(48px, 6vw, 72px); text-align: center">
+<p style="margin: 0 0 22px; font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: #4F6358; font-weight: 500; line-height: 1"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">work with me</span><img src="img/73f3d669ae6b7ce03010f98f96f84310.png" alt="" aria-hidden="true" width="340" height="48" style="display: inline-block; vertical-align: middle; width: 170px; height: auto"></p>
+<h1 id="work-h" style="margin: 0 auto 26px; max-width: 18ch; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: 68px; line-height: 1.04; color: #4B594D; width: min(1068px, 100%); height: auto"><span class="nw">coaching + strategy for steadier pivots</span></h1>
+
+</section>
+
+<figure aria-label="Manhattan skyline seen over Brooklyn treetops" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px) clamp(56px, 7vw, 88px)">
+<div style="padding: 12px; border: 1px solid #7D9183; border-radius: 4px">
+<img loading="lazy" decoding="async" src="img/skyline.webp" alt="The Manhattan skyline under a wide blue sky with clouds, seen from a Brooklyn rooftop over green treetops" style="display: block; width: 100%; aspect-ratio: 21 / 8; object-fit: cover; object-position: 50% 16%; border-radius: 2px; background: #D9CDB9">
+</div>
+</figure>
+
+
+
+
+
+<section aria-label="testimonial from Taylor">
+<figure style="max-width: 760px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 64px); text-align: center">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">Her calm presence and thoughtfulness made all the difference.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44">I came to the session feeling overstimulated<span class="nw">:</span> everything had to be done right now and perfectly. I have the tendency to be a rambler, but Divya is extremely thoughtful and clarifying. It’s very easy to speak to her without feeling judged. She listens closely and helps you notice the things hidden underneath what you say. I was able to slow down and notice what was contributing to my overwhelm. Divya’s calm presence and thoughtfulness made all the difference.</blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">Taylor</figcaption>
+</figure>
+</section>
+
+<section id="expect" aria-labelledby="logistics-h">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 64px); position: relative">
+<h2 id="logistics-h" style="margin: 0 0 clamp(24px, 3vw, 32px); text-align: center; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08; color: #4B594D">how to get started</h2>
+<div style="max-width: 1000px; margin: 0 auto; border-top: 1px solid #7D9183">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 64px; padding: clamp(28px, 3.5vw, 40px) 0; border-bottom: 1px solid #CDBFA9">
+<h3 style="flex: 1 1 220px; margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: 28px; line-height: 1.2; color: #4B594D"><span style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 38px; height: 38px; box-sizing: border-box; border: 1px solid #A9BBAE; border-radius: 50%; background: #F6F2EA; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-size: 18px; line-height: 1; color: #4B594D">1</span>connection call</span></h3>
+<div style="flex: 2 1 520px; min-width: 0; color: #3F4A44">
+<p style="margin: 0"><b>Every engagement with Gentle Pivot begins with a connection call.&nbsp;</b>It’s&nbsp;<span class="nw">a</span> fluid conversation for us to get a sense of what working together feels like and whether it is the right fit at the right time.&nbsp;We’ll discuss your goals, expectations, and questions. You’ll leave with a sense of how to move forward if you so choose.<br><br>Connection calls are free and no-pressure.</p>
+<p style="margin: 24px 0 0"><a href="https://tidycal.com/gentlepivot/connection20261201132722" style="display: inline-block; background: #4B594D; border: 1px solid #4B594D; color: #F6F2EA; text-decoration: none; padding: 14px 28px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book a connection call</a></p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 64px; padding: clamp(28px, 3.5vw, 40px) 0; border-bottom: 1px solid #CDBFA9">
+<h3 style="flex: 1 1 220px; margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: 28px; line-height: 1.2; color: #4B594D"><span style="display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="flex: none; width: 38px; height: 38px; box-sizing: border-box; border: 1px solid #A9BBAE; border-radius: 50%; background: #F6F2EA; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-size: 18px; line-height: 1; color: #4B594D">2</span>ongoing coaching + strategy work</span></h3>
+<div style="flex: 2 1 520px; min-width: 0; color: #3F4A44">
+<p style="margin: 0">If you decide you’d like to work with Gentle Pivot, you can book when you’re ready via TidyCal. Payment is due at time of booking.</p>
+<p style="margin: 14px 0 0; font-weight: 700">Already had your connection call and ready to book?</p>
+<p style="margin: 24px 0 28px"><a href="https://tidycal.com/gentlepivot" style="display: inline-block; background: transparent; border: 1px solid #4B594D; color: #4B594D; text-decoration: none; padding: 14px 28px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book coaching or strategy sessions here</a></p>
+<p style="margin: 0 0 8px"><a href="index.html#exp-h" data-page="index.html#exp-h" style="color: rgb(75, 89, 77)">Who benefits most from working with Gentle Pivot</a></p>
+<p style="margin: 0"><a href="about.html#how-i-work" data-page="about.html#how-i-work" style="color: #4B594D">What working with me is like</a></p>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="testimonial from Juan">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 8vw, 112px) clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px clamp(56px, 7vw, 104px)">
+<div style="flex: 0 1 400px; min-width: 0; position: relative; margin: 0 28px 28px 0">
+<div aria-hidden="true" style="position: absolute; left: 28px; top: 28px; right: -28px; bottom: -28px; background: linear-gradient(rgba(125,145,131,0.22), rgba(125,145,131,0.22)), #F6F2EA; border-radius: 4px"></div>
+<div style="position: relative; padding: 12px; border: 1px solid #7D9183; border-radius: 4px; background: #F6F2EA; transform: rotate(-1.5deg)"><img loading="lazy" decoding="async" src="img/sidewalk.webp" alt="Divya walking down a tree-lined Brooklyn sidewalk at sunset, flowering shrubs beside her" width="1200" height="1600" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 60%; border-radius: 2px"></div>
+</div>
+<figure style="flex: 1 1 440px; min-width: 0; margin: 0; text-align: left">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">She helped me recognize my own strengths and how I could use them to move forward.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44">Divya has a coaching style that truly resonates with me. She is present, engaging, and funny and still kept us focused on my goal. She helped me recognize my own strengths and how I could use them to move forward in a difficult situation. I came out of my session feeling clearer and more empowered. If you are considering working with Divya, don’t think twice – she is excellent!</blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">Juan</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="services" aria-labelledby="services-h" style="background: #65796D">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 64px)">
+<div style="background: #FBF8F2; border: 1px solid #7D9183; border-radius: 2px; outline: 1px solid #DCE3E1; outline-offset: 6px; padding: clamp(32px, 5vw, 64px)">
+<h2 id="services-h" style="margin: 0 0 14px 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08; color: #4B594D">services</h2>
+
+<div style="margin-top: 44px; display: flex; flex-direction: column; gap: 32px">
+<div id="coaching" style="background: #F6F2EA; border: 1px solid #E0D5C4; border-top: 6px solid #7D9183; border-radius: 2px; padding: clamp(28px, 4vw, 48px)">
+<p style="margin: 0 0 10px; font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: #4F6358; font-weight: 500; line-height: 1"><span aria-hidden="true" style="display: inline-block; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 30px; font-weight: 400; letter-spacing: 0; line-height: 1; color: #4B594D">1</span></p>
+<h3 style="margin: 0 0 32px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.1; color: #4B594D">coaching</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 28px">
+<article aria-labelledby="single-h" style="background: #FBF8F2; border: 1px solid #E0D5C4; border-top: 2px solid #7D9183; border-radius: 2px; padding: clamp(30px, 4vw, 44px); display: flex; flex-direction: column">
+<h4 id="single-h" style="margin: 0 0 14px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: 34px; line-height: 1.1; color: #4B594D">1:1 coaching, single session</h4>
+<p style="margin: 0 0 24px; color: #3F4A44">A standalone one-hour session. Some people call this a laser-focused session.</p>
+<p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 30px; color: #22302B">$250</p>
+</article>
+<article aria-labelledby="pack-h" style="background: #FBF8F2; border: 1px solid #E0D5C4; border-top: 2px solid #7D9183; border-radius: 2px; padding: clamp(30px, 4vw, 44px); display: flex; flex-direction: column">
+<h4 id="pack-h" style="margin: 0 0 14px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: 34px; line-height: 1.1; color: #4B594D">1:1 coaching, packages</h4>
+<p style="margin: 0 0 24px; color: #3F4A44">Packages of three or six one-hour virtual sessions. If we work together on a recurring basis, a package will probably be the most cost-effective option.</p>
+<div style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; color: #22302B"><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 30px">$720</span> <span style="font-size: 15px; color: #56625B">for 3 sessions ($240 each)</span></p>
+<p style="margin: 0; color: #22302B"><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 30px">$1,380</span> <span style="font-size: 15px; color: #56625B">for 6 sessions ($230 each)</span></p>
+</div>
+</article>
+</div>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 12px"><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="font-size: 13px; letter-spacing: 0.12em; color: #56625B">step 1</span><a href="https://tidycal.com/gentlepivot/connection20261201132722" style="display: inline-block; background: #4B594D; color: #F6F2EA; text-decoration: none; padding: 15px 28px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book a connection call</a></div><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="font-size: 13px; letter-spacing: 0.12em; color: #56625B">step 2</span><a href="https://tidycal.com/gentlepivot" style="display: inline-block; border: 1px solid #4B594D; color: #4B594D; text-decoration: none; padding: 14px 27px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book a coaching session or package</a></div></div>
+</div>
+<div id="strategy" style="background: #F6F2EA; border: 1px solid #E0D5C4; border-top: 6px solid #4B594D; border-radius: 2px; padding: clamp(28px, 4vw, 48px)">
+<p style="margin: 0 0 10px; font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: #4F6358; font-weight: 500; line-height: 1"><span aria-hidden="true" style="display: inline-block; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 30px; font-weight: 400; letter-spacing: 0; line-height: 1; color: #4B594D">2</span></p>
+<h3 style="margin: 0 0 32px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.1; color: #4B594D">strategy</h3>
+<div style="display: grid; grid-template-columns: minmax(0, 580px); gap: 28px">
+<article aria-labelledby="review-h" style="background: #FBF8F2; border: 1px solid #E0D5C4; border-top: 2px solid #7D9183; border-radius: 2px; padding: clamp(30px, 4vw, 44px); display: flex; flex-direction: column">
+<h4 id="review-h" style="margin: 0 0 14px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: 34px; line-height: 1.1; color: #4B594D">Job Search Strategy Session</h4>
+<p style="margin: 0 0 24px; color: #3F4A44">A 90-minute session reviewing your job search strategy together. What’s working, and what might you adjust to see more traction? Within 2 business days, you’ll receive a one- to two-page written plan with guidance, referrals, and next steps, based on your situation, job search best practices, and Gentle Pivot’s values.</p>
+<p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 30px; color: #22302B; margin-bottom: 12px">$350</p>
+<p style="margin: 0 0 28px; font-size: 13px; color: #56625B">This isn’t designed for emergencies or as a quick fix. Strategic guidance differs from person to person, and outcomes can’t be guaranteed.</p>
+
+</article>
+</div>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 12px"><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="font-size: 13px; letter-spacing: 0.12em; color: #56625B">step 1</span><a href="https://tidycal.com/gentlepivot/connection20261201132722" style="display: inline-block; background: #4B594D; color: #F6F2EA; text-decoration: none; padding: 15px 28px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book a connection call</a></div><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span style="font-size: 13px; letter-spacing: 0.12em; color: #56625B">step 2</span><a href="https://tidycal.com/gentlepivot/job-search-strategy20261201132722" style="display: inline-block; border: 1px solid #4B594D; color: #4B594D; text-decoration: none; padding: 14px 27px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book a strategy session</a></div></div>
+</div>
+</div>
+</div>
+<div id="decide" style="margin-top: clamp(40px, 5vw, 64px); background: #FBF8F2; border: 1px solid #7D9183; border-radius: 2px; outline: 1px solid #DCE3E1; outline-offset: 6px; padding: clamp(40px, 6vw, 72px) clamp(24px, 5vw, 64px); text-align: center">
+<h2 id="decide-h" style="margin: 0 auto 18px; max-width: 30ch; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(28px, 2.6vw, 34px); line-height: 1.3; color: #4B594D; text-wrap: balance">Ready to partner with Gentle Pivot, but not sure if you want to start with coaching or strategy?&nbsp;</h2>
+<p style="margin: 0 auto 32px; max-width: 52ch; font-size: 19px; color: #3F4A44">Book a free connection call and we can decide together.</p>
+<a href="https://tidycal.com/gentlepivot/connection20261201132722" style="display: inline-block; background: #4B594D; color: #F6F2EA; text-decoration: none; padding: 16px 32px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book a connection call</a>
+</div>
+</div>
+</section>
+
+<section aria-label="testimonial from H.A.">
+<figure style="max-width: 760px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 64px); text-align: center">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">I shifted my focus to being very mindful of the inner work I needed to do alongside my job search.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44"><p style="margin: 0">I’ve always been a task-oriented person, and my rush to form the best strategy in my pivot meant I wasn’t being intentional and taking my time. Divya’s gentle approach helped me realize how chaotic my thoughts were, even if my words were very self-assured. <br><br>No matter how knowledgeable you may feel about what you need to do next, working with Gentle Pivot will help you identify the root cause of your pivot and help you reorient yourself to it. Working with Divya is more marathon than sprint. You’ll be challenged to view yourself and your goals with a long-term horizon.</p></blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">H.A.</figcaption>
+</figure>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column">
+<h2 id="faq-h" style="margin: 0 0 14px 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08; color: #4B594D">FAQ</h2>
+<img loading="lazy" decoding="async" class="faq-face" src="img/21edd8c2025fe8a109ec2511354ea96a.png" alt="" aria-hidden="true" width="236" height="158" style="display: block; width: 180px; max-width: 100%; height: auto; margin: auto 0 auto auto; padding: 32px 0">
+</div>
+<div style="flex: 2 1 560px; min-width: 0; border-top: 1px solid #7D9183">
+<details style="border-bottom: 1px solid #CDBFA9; padding: 20px 0"><summary style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 24px; font-weight: 500; color: #4B594D; list-style: none; padding: 8px 0">What is coaching? How is it different from therapy or consulting?</summary><p style="margin: 12px 0 0; color: #3F4A44">Coaching is a partnership guided by what matters most to you. It’s less “what about my past is making this happen now?” and more “how do you want to move forward knowing this is happening now?”</p><p style="margin: 12px 0 0; color: #3F4A44">Gentle Pivot offers both coaching and strategy. In coaching sessions, you set the direction and I help you find your own answers. In a Job Search Strategy Session, you’re paying for my expertise and a clear recommendation, rather than for help finding your own answers, and you still decide what to act on.</p><p style="margin: 12px 0 0; color: #3F4A44">More on my <a href="policies.html#coaching" data-page="policies.html#coaching" style="color: #4B594D">policies page</a>.</p></details>
+<details style="border-bottom: 1px solid #CDBFA9; padding: 20px 0"><summary style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 24px; font-weight: 500; color: #4B594D; list-style: none; padding: 8px 0">How do I know I’m ready for coaching?</summary><p style="margin: 12px 0 0; color: #3F4A44">It’s mostly about being curious about what’s next and willing to do some self-reflection to get there. Coaching is never a quick fix. Often, it’s a reframe or reworking of how you’ve always done things, and that can be uncomfortable, challenging, and tiring.</p><p style="margin: 12px 0 0; color: #3F4A44">If you’re waiting for more clarity before reaching out, coaching might be what gets you there. Connection calls are low-risk ways to find out more.</p></details>
+<details style="border-bottom: 1px solid #CDBFA9; padding: 20px 0"><summary style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 24px; font-weight: 500; color: #4B594D; list-style: none; padding: 8px 0">How do I choose the right coach?</summary><p style="margin: 12px 0 0; color: #3F4A44">Most coaches offer a free intro call, often called a connection call or a discovery call. This is the only chance you get to test the waters of a practice (and person) before making a financial investment. The time is for you to ask questions and learn how the coach works, what kinds of clients they enjoy partnering with, and gauge for yourself whether their approach fits where you are right now.</p></details>
+<details style="border-bottom: 1px solid #CDBFA9; padding: 20px 0"><summary style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 24px; font-weight: 500; color: #4B594D; list-style: none; padding: 8px 0">How do scheduling and payments work?</summary><p style="margin: 12px 0 0; color: #3F4A44">Everything is booked through TidyCal, from free connection calls to paid sessions and packages. Paid sessions and packages are paid in full at the time of booking, through TidyCal’s Stripe integration.</p></details>
+<details style="border-bottom: 1px solid #CDBFA9; padding: 20px 0"><summary style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 24px; font-weight: 500; color: #4B594D; list-style: none; padding: 8px 0">Is what I share confidential?</summary><p style="margin: 12px 0 0; color: #3F4A44">Yes, with two exceptions, covered on my <a href="policies.html#privacy" data-page="policies.html#privacy" style="color: #4B594D">policies page</a>. I keep handwritten notes from your session in a locked cabinet in my office. Digital notes and emails are stored in Gentle Pivot’s Google Drive or Google Mail.</p></details>
+<details style="border-bottom: 1px solid #CDBFA9; padding: 20px 0"><summary style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 24px; font-weight: 500; color: #4B594D; list-style: none; padding: 8px 0">I can’t afford coaching right now. How can Gentle Pivot help?</summary><p style="margin: 12px 0 0; color: #3F4A44">Accessibility is very important to me. I offer pro bono and reduced-cost spots for people who are ready for coaching but for whom it’s out of budget right now.</p><p style="margin: 12px 0 0; color: #3F4A44"><b>My pro bono and reduced-cost sessions are currently full.</b> To ask about them and get on the list to hear when they open again, please email <a href="mailto:hello@mygentlepivot.com?subject=Pro%20bono%20or%20reduced-cost%20coaching" style="color: #4B594D">hello@mygentlepivot.com</a>.</p><p style="margin: 12px 0 0; color: #3F4A44">If you’re a displaced public servant or mission-driven worker, Grounded Idealist’s <a href="https://www.groundedidealist.co/coaching-collaborative" style="color: #4B594D">Coaching Collaborative</a> offers free coaching through its network of volunteer coaches. You can sign up with them directly.</p><p style="margin: 12px 0 0; color: #3F4A44">I also have a strong network of talented coaches who focus on everything from polyamory and non-traditional relationships to creative leadership, divorce, and retirement. Many of them offer pro bono sessions too, and I’m happy to connect you.</p><p style="margin: 12px 0 0; color: #3F4A44">Make use of my <a href="resources.html" data-page="resources.html" style="color: #4B594D">resources</a> page. Everything there is free, and these are the same tools I use with clients.</p></details>
+</div>
+</div>
+</section>
+
+<section aria-label="book a connection call" style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 5vw, 64px)">
+<div style="position: relative; background: #4B594D; color: #F6F2EA; border-radius: 2px; padding: clamp(48px, 7vw, 88px) clamp(24px, 5vw, 64px); text-align: center; outline: 1px solid #7D9183; outline-offset: -14px">
+<h2 style="margin: 0 0 14px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 400; font-size: clamp(36px, 4.2vw, 58px); line-height: 1.08">start with a conversation</h2>
+<p style="margin: 0 auto 32px; max-width: 46ch; color: #D2DCD5; font-size: 19px">Connection calls are free, no-strings-attached time for you to decide if partnering with Gentle Pivot is right for you.</p>
+<a href="https://tidycal.com/gentlepivot/connection20261201132722" style="display: inline-block; background: #F6F2EA; color: #4B594D; text-decoration: none; padding: 16px 34px; border-radius: 2px; font-size: 15px; font-weight: 400; letter-spacing: 0.06em">book a connection call</a>
+</div>
+</section>
+
+</main>
+
+<footer style="background: #1A2723; color: #F6F2EA; width: 100%">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px clamp(20px, 5vw, 64px) 48px; display: flex; flex-wrap: wrap; gap: 40px 80px; justify-content: space-between">
+<div style="flex: 1 1 260px; min-width: 0; max-width: 380px">
+<div style="display: flex; align-items: center; gap: 12px; margin: 0 0 14px"><img loading="lazy" decoding="async" src="img/logo-96.png" alt="" width="44" height="44" style="display: block; width: 44px; height: 44px"><p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 28px; font-weight: 400">gentle pivot</p></div>
+<p style="margin: 0; font-size: 15px; color: #E7ECE7">A coaching practice for those of us who are ready to design a softer path to success.</p>
+</div>
+<form data-gp="newsletter" style="flex: 1 1 340px; min-width: 0; max-width: 520px" action="#"><input type="text" name="gp_hp_trap" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
+
+<label for="email-f" style="display: block; margin: 0 0 12px; font-size: 15px; color: #E7ECE7">Sign up to get a copy of <i>small pivots</i>, my seasonal newsletter intended to bring more gentleness to your inbox. Unsubscribe at any time.</label><div style="display: flex; flex-wrap: wrap; gap: 10px">
+<input id="email-f" type="email" autocomplete="email" aria-label="Email" placeholder="you@example.com" style="flex: 1 1 200px; min-width: 0; font: inherit; font-size: 15px; padding: 13px 16px; border: 1px solid rgba(246,242,234,0.45); border-radius: 2px; background: rgba(246,242,234,0.1); color: #F6F2EA">
+<button type="submit" style="font: inherit; font-size: 15px; font-weight: 400; letter-spacing: 0.06em; padding: 13px 24px; border: 1px solid #F6F2EA; border-radius: 2px; background: #F6F2EA; color: #4B594D; cursor: pointer">sign up</button>
+</div>
+<p role="status" aria-live="polite" style="min-height: 1.4em; margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: #E7ECE7"></p>
+</form>
+</div>
+<div style="border-top: 1px solid rgba(246,242,234,0.2)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px clamp(20px, 5vw, 64px) 30px; display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; font-size: 13px; color: #E7ECE7">
+<span>© Gentle Pivot Coaching &amp; Consulting 2026</span>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a href="index.html" data-page="index.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">home</a>
+<a href="about.html" data-page="about.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">about</a>
+<a href="work.html" data-page="work.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">work with me</a>
+<a href="resources.html" data-page="resources.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">resources</a>
+<a href="policies.html" data-page="policies.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">policies</a>
+<a href="privacy.html" data-page="privacy.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">privacy + terms</a>
+<a href="mailto:hello@mygentlepivot.com" style="color: #E7ECE7; display: inline-block; padding: 12px 0">contact</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+
+<script>
+var TOOLS_URL="";
+document.querySelectorAll('form[data-gp]').forEach(function(f){var busy=false,done=false,kind=f.getAttribute('data-gp');f.addEventListener('submit',function(e){e.preventDefault();if(busy||done)return;var inp=f.querySelector('input[type=email]'),msg=f.querySelector('[role=status]'),em=((inp&&inp.value)||'').trim();
+function say(t){if(msg)msg.textContent=t;}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){say('Please enter a valid email address.');if(inp)inp.focus();return;}
+var hp=f.querySelector('input[name="gp_hp_trap"]');
+if(kind==='tools'){var picked=Array.prototype.slice.call(f.querySelectorAll('input[name="tools"]:checked')).map(function(c){return c.value;});if(!picked.length){say('Please choose at least one tool.');return;}
+var URL=TOOLS_URL;if(hp&&hp.value){done=true;say('Thank you. Your tools are on their way to your inbox.');return;}
+if(!/^https:\/\//.test(URL)){say('This form isn’t connected yet. It’ll be connected once the site launches.');return;}
+busy=true;say('Sending...');var body=new URLSearchParams({form:'tools',email:em,page:location.pathname});picked.forEach(function(v){body.append('tools',v);});var nl=f.querySelector('input[name="newsletter"]');if(nl&&nl.checked)body.append('newsletter',nl.value||'yes');
+fetch(URL,{method:'POST',body:body}).then(function(r){return r.json();}).then(function(d){busy=false;if(d&&d.ok){done=true;say('Thank you. Your tools are on their way to your inbox.');}else{say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');}},function(){busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});return;}
+if(hp&&hp.value){done=true;var r0=inp&&inp.parentNode;if(r0)r0.style.display='none';say('You’re on the list. Thank you for being here.');return;}
+if(!/^https:\/\//.test(TOOLS_URL)){say('Sign-ups will open when the site launches.');return;}
+busy=true;say('Signing you up...');
+fetch(TOOLS_URL,{method:'POST',body:new URLSearchParams({form:'newsletter',email:em,page:location.pathname})}).then(function(r){return r.json();}).then(function(d){busy=false;if(!(d&&d.ok)){say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');return;}done=true;var row=inp&&inp.parentNode;if(row)row.style.display='none';say('You’re on the list. Thank you for being here.');},function(){busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});});});
+</script>
+<script>
+
+(function(){var h=document.querySelector('header.gp-sticky');if(!h)return;var rm=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+h.style.transition=rm?'none':'transform .3s ease';var last=scrollY||0,hid=false;function set(v){if(v===hid)return;hid=v;h.style.transform=v?'translateY(-100%)':'';}
+addEventListener('scroll',function(){var y=scrollY||0;if(y<120)set(false);else if(y>last+6)set(true);else if(y<last-6)set(false);last=y;},{passive:true});
+addEventListener('mousemove',function(e){if(e.clientY<90)set(false);});document.addEventListener('focusin',function(e){if(h.contains(e.target))set(false);});})();
+
+</script>
+<script>(function(){if(document.documentElement.className.indexOf('gp-locked')<0)return;var H='c3f4bc91980ece795261282891812c948fd6344f4a60608a0a5809e4a430bf1d';
+var d=document.createElement('div');d.id='gp-lock';d.innerHTML='<form><img src="img/logo-96.png" alt=""><h1>gentle pivot</h1><p>This preview is password protected.</p><label for="gp-pw">Password</label><input id="gp-pw" type="password" autocomplete="current-password" placeholder="password"><button type="submit">enter</button><div class="err" role="alert"></div></form>';
+document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('input'),e=d.querySelector('.err');i.focus();
+function hex(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('')}
+f.addEventListener('submit',function(ev){ev.preventDefault();var v=i.value.trim();
+var done=function(ok){if(ok){try{localStorage.setItem('gp-beta','1')}catch(x){}try{sessionStorage.setItem('gp-beta','1')}catch(x){}document.documentElement.className=document.documentElement.className.replace(' gp-locked','');d.remove();}else{e.textContent='That password didn’t work. Try again.';i.select();}};
+try{crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)).then(function(b){done(hex(b)===H)},function(){done(false)})}catch(x){done(false)}});})();</script>
+</body>
+</html>
