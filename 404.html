@@ -11,6 +11,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,50,0;1,9..144,300..600,50,0&amp;family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+
 <style>
 body{margin:0;background:#1A2723}
 a{color:#4B594D}a:hover{color:#3C473E}
@@ -37,7 +38,6 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 }
 
 </style>
-
 <style>a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #4B594D;outline-offset:3px}footer :focus-visible,[style*="background: #4B594D"] :focus-visible{outline-color:#F6F2EA}</style>
 </head>
 <body>
@@ -68,7 +68,7 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 <p style="margin: 0 auto 12px; max-width: 34ch; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.35; color: #4B594D">We fell asleep on the job! That link didn’t go where it was supposed to.</p>
 <p style="margin: 0 auto 40px; max-width: 46ch; font-size: 18px; color: #3F4A44">Wanna try one of the below links instead?</p>
 <ul style="list-style: none; margin: 0 0 48px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 40px">
-<li><a href="index.html" data-page="index.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">home</a></li><li><a href="about.html" data-page="about.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">about</a></li><li><a href="work.html" data-page="work.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">work with me</a></li><li><a href="resources.html" data-page="resources.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">free resources</a></li>
+<li><a href="index.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">home</a></li><li><a href="about.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">about</a></li><li><a href="work.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">work with me</a></li><li><a href="resources.html" style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 22px; color: #4B594D; text-decoration: none; border-bottom: 1.5px solid #E8C030; padding-bottom: 2px">free resources</a></li>
 </ul>
 <p style="margin: 0 0 20px; font-size: 16px; color: #56625B">Or, if you were looking for me, let’s talk.</p>
 <a href="https://tidycal.com/gentlepivot/connection20261201132722" target="_blank" rel="noopener" style="display: inline-block; background: #4B594D; color: #F6F2EA; text-decoration: none; padding: 16px 32px; border-radius: 2px; font-size: 15px; letter-spacing: 0.06em">book a connection call</a>
@@ -96,7 +96,7 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="policies.html" data-page="policies.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">policies</a>
 <a href="privacy.html" data-page="privacy.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">privacy + terms</a>
-<a href="mailto:hello@mygentlepivot.com" style="color: #E7ECE7; display: inline-block; padding: 12px 0">contact</a>
+<a href="mailto:hello@mygentlepivot.com" style="color: #E7ECE7; display: inline-block; padding: 12px 0">hello@mygentlepivot.com</a>
 </div>
 </div>
 </div>
@@ -111,10 +111,10 @@ function say(t){if(msg)msg.textContent=t;}
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){say('Please enter a valid email address.');if(inp)inp.focus();return;}
 var hp=f.querySelector('input[name="gp_hp_trap"]');
 if(kind==='tools'){var picked=Array.prototype.slice.call(f.querySelectorAll('input[name="tools"]:checked')).map(function(c){return c.value;});if(!picked.length){say('Please choose at least one tool.');return;}
-var URL=TOOLS_URL;if(hp&&hp.value){done=true;say('Your tools are on their way to your inbox. 🌱');return;}
+var URL=TOOLS_URL;if(hp&&hp.value){say('Your tools are on their way to your inbox. 🌱');return;}
 if(!/^https:\/\//.test(URL)){say('This form isn’t connected yet. It’ll be connected once the site launches.');return;}
-busy=true;say('Sending...');var slow=setTimeout(function(){if(busy){busy=false;done=true;say('Your tools are on their way to your inbox. 🌱');}},10000);var body=new URLSearchParams({form:'tools',email:em,page:location.pathname});picked.forEach(function(v){body.append('tools',v);});var nl=f.querySelector('input[name="newsletter"]');if(nl&&nl.checked)body.append('newsletter',nl.value||'yes');
-fetch(URL,{method:'POST',body:body}).then(function(r){return r.json();}).then(function(d){clearTimeout(slow);if(done)return;busy=false;if(d&&d.ok){done=true;say('Your tools are on their way to your inbox. 🌱');}else{say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');}},function(){clearTimeout(slow);if(done)return;busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});return;}
+busy=true;say('Sending...');var slow=setTimeout(function(){if(busy){busy=false;say('Your tools are on their way to your inbox. 🌱');}},10000);var body=new URLSearchParams({form:'tools',email:em,page:location.pathname});picked.forEach(function(v){body.append('tools',v);});var nl=f.querySelector('input[name="newsletter"]');if(nl&&nl.checked)body.append('newsletter',nl.value||'yes');
+fetch(URL,{method:'POST',body:body}).then(function(r){return r.json();}).then(function(d){clearTimeout(slow);if(!busy)return;busy=false;if(d&&d.ok){say('Your tools are on their way to your inbox. 🌱');}else{say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');}},function(){clearTimeout(slow);if(!busy)return;busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});return;}
 if(hp&&hp.value){done=true;var r0=inp&&inp.parentNode;if(r0)r0.style.display='none';(function(){var lb=f.querySelector('label[for="email-f"]');if(lb)lb.style.display='none';if(msg)msg.innerHTML='You are signed up for <i>small pivots</i>. 🌱';})();return;}
 if(!/^https:\/\//.test(TOOLS_URL)){say('Sign-ups will open when the site launches.');return;}
 busy=true;say('Signing you up...');var ok2=function(){done=true;var row=inp&&inp.parentNode;if(row)row.style.display='none';(function(){var lb=f.querySelector('label[for="email-f"]');if(lb)lb.style.display='none';if(msg)msg.innerHTML='You are signed up for <i>small pivots</i>. 🌱';})();};var slow2=setTimeout(function(){if(busy){busy=false;ok2();}},10000);

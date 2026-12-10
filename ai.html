@@ -5,11 +5,22 @@
 <script>(function(){var h=(location.hash||'').slice(1);if(h.indexOf('go-')!==0)return;var p=h.slice(3).split('--');if(!/^[a-z0-9]+$/.test(p[0]))return;var t=(p[0]==='404'?'404':p[0])+'.html'+(p[1]&&/^[A-Za-z0-9-]+$/.test(p[1])?'#'+p[1]:'');location.replace(t);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI policy · Gentle Pivot</title>
+<link rel="canonical" href="https://mygentlepivot.com/ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gentle Pivot">
+<meta property="og:title" content="AI policy · Gentle Pivot">
+<meta property="og:url" content="https://mygentlepivot.com/ai.html">
+<meta property="og:image" content="https://mygentlepivot.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gentle Pivot: Your next chapter doesn’t have to feel like a choice between success and yourself. Photo of Divya Prakash in front of her bookshelves.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo-96.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,50,0;1,9..144,300..600,50,0&amp;family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+
 <style>
 body{margin:0;background:#1A2723}
 a{color:#4B594D}a:hover{color:#3C473E}
@@ -36,7 +47,6 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 }
 
 </style>
-
 <style>a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #4B594D;outline-offset:3px}footer :focus-visible,[style*="background: #4B594D"] :focus-visible{outline-color:#F6F2EA}</style>
 </head>
 <body>
@@ -69,7 +79,7 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 <h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">how Gentle Pivot uses AI</h2>
 <p style="margin: 0 0 14px">Gentle Pivot uses AI for design, formatting, limited writing support, and spell checking. Everything Gentle Pivot publishes or sends, whether or not it has been edited with AI, gets a final review and is in the founder’s own words. Gentle Pivot does not use AI to do its thinking; that part stays with the founder. Gentle Pivot began in a set of composition notebooks.</p>
 <p style="margin: 0 0 14px">Gentle Pivot also uses AI to support systems design, coding, scripting, management, and troubleshooting. For example, when you sign up for the newsletter or request free tools, a Google Apps Script built with AI’s help processes your information and sends the email automatically. The script itself is not AI, and it does not send your information to an AI tool. The intention behind this use of AI is to let routine admin work run smoothly and automatically, so that time, energy, and attention go to designing tools and coaching.</p>
-<p style="margin: 0 0 14px">The services Gentle Pivot uses, including those with built-in AI features, are listed to the best of Gentle Pivot’s knowledge in the privacy policy, under “<a href="privacy.html#who-else" data-page="privacy.html#who-else">who else handles your information</a>.” Services used for sessions, bookings, and payments are listed on the <a href="policies.html#client-info" data-page="policies.html#client-info">policies page</a>.</p>
+<p style="margin: 0 0 14px">The services Gentle Pivot uses, including those with built-in AI features, are listed to the best of Gentle Pivot’s knowledge in the privacy policy, under “<a href="privacy.html#who-else">who else handles your information</a>.” Services used for sessions, bookings, and payments are listed on the <a href="policies.html#client-info">policies page</a>.</p>
 <h2 style="margin: 48px 0 12px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-weight: 500; font-size: 30px; line-height: 1.2; color: #4B594D">what Gentle Pivot does not use AI for</h2>
 <p style="margin: 0 0 14px">Gentle Pivot does not use AI to:</p>
 <ul style="margin: 0 0 14px; padding-left: 22px"><li style="margin: 0 0 8px">Coach you. Coaching and strategy sessions are always with a person.</li><li style="margin: 0 0 8px">Make decisions about you, such as whether to work together or what to recommend.</li><li style="margin: 0 0 8px">Write, reword, or invent testimonials.</li></ul>
@@ -107,7 +117,7 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="policies.html" data-page="policies.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">policies</a>
 <a href="privacy.html" data-page="privacy.html" style="color: #E7ECE7; display: inline-block; padding: 12px 0">privacy + terms</a>
-<a href="mailto:hello@mygentlepivot.com" style="color: #E7ECE7; display: inline-block; padding: 12px 0">contact</a>
+<a href="mailto:hello@mygentlepivot.com" style="color: #E7ECE7; display: inline-block; padding: 12px 0">hello@mygentlepivot.com</a>
 </div>
 </div>
 </div>
@@ -122,10 +132,10 @@ function say(t){if(msg)msg.textContent=t;}
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){say('Please enter a valid email address.');if(inp)inp.focus();return;}
 var hp=f.querySelector('input[name="gp_hp_trap"]');
 if(kind==='tools'){var picked=Array.prototype.slice.call(f.querySelectorAll('input[name="tools"]:checked')).map(function(c){return c.value;});if(!picked.length){say('Please choose at least one tool.');return;}
-var URL=TOOLS_URL;if(hp&&hp.value){done=true;say('Your tools are on their way to your inbox. 🌱');return;}
+var URL=TOOLS_URL;if(hp&&hp.value){say('Your tools are on their way to your inbox. 🌱');return;}
 if(!/^https:\/\//.test(URL)){say('This form isn’t connected yet. It’ll be connected once the site launches.');return;}
-busy=true;say('Sending...');var slow=setTimeout(function(){if(busy){busy=false;done=true;say('Your tools are on their way to your inbox. 🌱');}},10000);var body=new URLSearchParams({form:'tools',email:em,page:location.pathname});picked.forEach(function(v){body.append('tools',v);});var nl=f.querySelector('input[name="newsletter"]');if(nl&&nl.checked)body.append('newsletter',nl.value||'yes');
-fetch(URL,{method:'POST',body:body}).then(function(r){return r.json();}).then(function(d){clearTimeout(slow);if(done)return;busy=false;if(d&&d.ok){done=true;say('Your tools are on their way to your inbox. 🌱');}else{say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');}},function(){clearTimeout(slow);if(done)return;busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});return;}
+busy=true;say('Sending...');var slow=setTimeout(function(){if(busy){busy=false;say('Your tools are on their way to your inbox. 🌱');}},10000);var body=new URLSearchParams({form:'tools',email:em,page:location.pathname});picked.forEach(function(v){body.append('tools',v);});var nl=f.querySelector('input[name="newsletter"]');if(nl&&nl.checked)body.append('newsletter',nl.value||'yes');
+fetch(URL,{method:'POST',body:body}).then(function(r){return r.json();}).then(function(d){clearTimeout(slow);if(!busy)return;busy=false;if(d&&d.ok){say('Your tools are on their way to your inbox. 🌱');}else{say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');}},function(){clearTimeout(slow);if(!busy)return;busy=false;say('Something went wrong. Please try again, or email hello@mygentlepivot.com.');});return;}
 if(hp&&hp.value){done=true;var r0=inp&&inp.parentNode;if(r0)r0.style.display='none';(function(){var lb=f.querySelector('label[for="email-f"]');if(lb)lb.style.display='none';if(msg)msg.innerHTML='You are signed up for <i>small pivots</i>. 🌱';})();return;}
 if(!/^https:\/\//.test(TOOLS_URL)){say('Sign-ups will open when the site launches.');return;}
 busy=true;say('Signing you up...');var ok2=function(){done=true;var row=inp&&inp.parentNode;if(row)row.style.display='none';(function(){var lb=f.querySelector('label[for="email-f"]');if(lb)lb.style.display='none';if(msg)msg.innerHTML='You are signed up for <i>small pivots</i>. 🌱';})();};var slow2=setTimeout(function(){if(busy){busy=false;ok2();}},10000);
