@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <script>(function(){var h=(location.hash||'').slice(1);if(h.indexOf('go-')!==0)return;var p=h.slice(3).split('--');if(!/^[a-z0-9]+$/.test(p[0]))return;var t=(p[0]==='404'?'404':p[0])+'.html'+(p[1]&&/^[A-Za-z0-9-]+$/.test(p[1])?'#'+p[1]:'');location.replace(t);})();</script>
-<script>(function(){var ok=false;try{ok=localStorage.getItem('gp-beta')==='1';}catch(e){}try{ok=ok||sessionStorage.getItem('gp-beta')==='1';}catch(e){}if(!ok)document.documentElement.className+=' gp-locked';})();</script>
-<style>html.gp-locked body>*:not(#gp-lock){display:none!important}#gp-lock{position:fixed;inset:0;z-index:9999;background:#F6F2EA;display:flex;align-items:center;justify-content:center;padding:24px;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;color:#22302B}#gp-lock form{width:100%;max-width:360px;text-align:center}#gp-lock img{width:64px;height:64px}#gp-lock h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:28px;margin:12px 0 6px;color:#4B594D}#gp-lock p{margin:0 0 20px;font-size:15px;color:#56625B}#gp-lock label{position:absolute;left:-9999px}#gp-lock input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:13px 16px;border:1px solid #7D9183;border-radius:2px;background:#FBF8F2;color:#22302B}#gp-lock button{margin-top:12px;width:100%;font:inherit;font-size:15px;letter-spacing:.06em;padding:14px;border:none;border-radius:2px;background:#4B594D;color:#F6F2EA;cursor:pointer;min-height:44px}#gp-lock .err{color:#8A3B2E;font-size:14px;margin-top:10px;min-height:20px}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gentle Pivot</title>
 <link rel="icon" href="img/logo-96.png">
@@ -52,6 +50,7 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 <style>a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #4B594D;outline-offset:3px}footer :focus-visible,[style*="background: #4B594D"] :focus-visible{outline-color:#F6F2EA}</style>
 <style>@media (min-width:700px) and (max-width:1099px){.hero-photo{order:-1;width:min(420px,calc((100vh - 330px) * 0.8))!important;flex:0 0 auto!important;margin:0 auto!important}}@media (min-width:1100px){.hero{flex-wrap:nowrap!important}.hero>div:first-child{flex:1 1 480px!important}}@media (min-width:1100px){.hero-photo{flex:0 0 auto!important;width:min(508px,calc((100vh - 230px) * 0.8))!important;height:auto!important;align-self:flex-start;margin-left:auto}}</style>
 <style>@media (max-width:599px){.hey-row{flex-direction:column;align-items:center!important}.hey-row>.hey-photo{flex:none!important;width:min(100%,300px)}.hey-photo>div{margin:0 auto!important}}@media (max-width:699px){.hero-photo{flex-basis:67%!important;width:67%!important}}@media (max-width:1099px){.hero>div:first-child{text-align:center}.hero>div:first-child>h1,.hero>div:first-child>p{margin-left:auto!important;margin-right:auto!important}.hero>div:first-child>img{margin-left:auto!important;margin-right:auto!important}.hero>div:first-child>div{justify-content:center}}</style>
+<style>.tq{position:relative}.tq>input{position:absolute;bottom:22px;left:0;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}.tq-slides{display:grid}.tq-s{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .4s ease}#tq1:checked~.tq-slides .tq-s1{visibility:visible;opacity:1}#tq1:checked~.tq-nav .tq-p1,#tq1:checked~.tq-nav .tq-n1{display:flex}#tq1:checked~.tq-nav .tq-d1{background:#4B594D}#tq2:checked~.tq-slides .tq-s2{visibility:visible;opacity:1}#tq2:checked~.tq-nav .tq-p2,#tq2:checked~.tq-nav .tq-n2{display:flex}#tq2:checked~.tq-nav .tq-d2{background:#4B594D}#tq3:checked~.tq-slides .tq-s3{visibility:visible;opacity:1}#tq3:checked~.tq-nav .tq-p3,#tq3:checked~.tq-nav .tq-n3{display:flex}#tq3:checked~.tq-nav .tq-d3{background:#4B594D}#tq4:checked~.tq-slides .tq-s4{visibility:visible;opacity:1}#tq4:checked~.tq-nav .tq-p4,#tq4:checked~.tq-nav .tq-n4{display:flex}#tq4:checked~.tq-nav .tq-d4{background:#4B594D}#tq5:checked~.tq-slides .tq-s5{visibility:visible;opacity:1}#tq5:checked~.tq-nav .tq-p5,#tq5:checked~.tq-nav .tq-n5{display:flex}#tq5:checked~.tq-nav .tq-d5{background:#4B594D}#tq6:checked~.tq-slides .tq-s6{visibility:visible;opacity:1}#tq6:checked~.tq-nav .tq-p6,#tq6:checked~.tq-nav .tq-n6{display:flex}#tq6:checked~.tq-nav .tq-d6{background:#4B594D}.tq-nav{display:flex;align-items:center;gap:28px;margin-top:36px}.tq-c .tq-nav{justify-content:center}.tq-p,.tq-n{display:none}.tq-p{order:1}.tq-dots{display:flex;gap:10px;order:2}.tq-n{order:3}.tq-btn{width:48px;height:48px;box-sizing:border-box;border:1px solid #4B594D;border-radius:50%;align-items:center;justify-content:center;cursor:pointer;color:#4B594D;font-size:20px;line-height:1;background:#F6F2EA}.tq-btn:hover{background:#E7ECE7}.tq-d{width:9px;height:9px;box-sizing:border-box;border-radius:50%;border:1px solid #4B594D;cursor:pointer;background:transparent}.tq>input:focus-visible~.tq-nav .tq-dots{outline:2px solid #4B594D;outline-offset:6px;border-radius:8px}</style>
 </head>
 <body>
 
@@ -185,13 +184,70 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 </div>
 </section>
 
-<section aria-label="testimonial from Auburn">
-<figure style="max-width: 760px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 64px); text-align: center">
+<section aria-label="client quotes">
+<div style="max-width: 760px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 64px)">
+<div class="tq tq-c" role="group" aria-label="client quotes">
+<input type="radio" name="tq" id="tq1" aria-label="quote 1 of 6" checked>
+<input type="radio" name="tq" id="tq2" aria-label="quote 2 of 6">
+<input type="radio" name="tq" id="tq3" aria-label="quote 3 of 6">
+<input type="radio" name="tq" id="tq4" aria-label="quote 4 of 6">
+<input type="radio" name="tq" id="tq5" aria-label="quote 5 of 6">
+<input type="radio" name="tq" id="tq6" aria-label="quote 6 of 6">
+<div class="tq-slides">
+<figure class="tq-s tq-s1" style="margin: 0; text-align: center">
 <p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
 <p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">Gently helping me translate insight into clear, grounded action.</p>
 <blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44">Divya offers a coaching container that invites deep introspection and self-discovery. I often arrive to our sessions carrying complex, tangled ideas, and it’s easy for me to become overwhelmed by the sheer weight of them. With remarkable presence and care, Divya guides me through these explorations; holding spaciousness and compassion as I unravel my thoughts, then gently helping me translate insight into clear, grounded action.</blockquote>
 <figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">Auburn</figcaption>
 </figure>
+<figure class="tq-s tq-s2" style="margin: 0; text-align: center">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">Divya leads with a deep warm empathy that comes from having lived experience.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44"><p style="margin: 0 0 1em">The name really sums it up. Changing careers can feel jarring, jagged, and abrupt. Working with Gentle Pivot helped smooth out those fears and helped me to slow things down and find an approach that made the shift feel attainable, sustainable, and authentic.</p><p style="margin: 0">Divya leads with a deep warm empathy that comes with having lived the experience. I felt really understood from our first chat together and when she listens and coaches me I can tell she is paying attention and is connected. Her questions are thought provoking in the best and most gentle way.</p></blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">Melinda</figcaption>
+</figure>
+<figure class="tq-s tq-s3" style="margin: 0; text-align: center">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">She has a rare gift for holding space.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44">Having partnered with Divya for several coaching sessions, I can say with certainty that she is an exceptional coach. She has a rare gift for holding space, and her presence made me feel safe and supported from our very first session. Divya has a natural ability to gently get to the heart of any topic I brought into our sessions, which helped me navigate my challenges and walk away with more confidence and clarity than I had before. If you want a coach who combines deep empathy with transformative insight, I cannot recommend Divya enough.</blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">Alessandra</figcaption>
+</figure>
+<figure class="tq-s tq-s4" style="margin: 0; text-align: center">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">She helped me recognize my own strengths and how I could use them to move forward.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44">Divya has a coaching style that truly resonates with me. She is present, engaging, and funny and still kept us focused on my goal. She helped me recognize my own strengths and how I could use them to move forward in a difficult situation. I came out of my session feeling clearer and more empowered. If you are considering working with Divya, don’t think twice – she is excellent!</blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">Juan</figcaption>
+</figure>
+<figure class="tq-s tq-s5" style="margin: 0; text-align: center">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">Her calm presence and thoughtfulness made all the difference.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44">I came to the session feeling overstimulated<span class="nw">:</span> everything had to be done right now and perfectly. I have the tendency to be a rambler, but Divya is extremely thoughtful and clarifying. It’s very easy to speak to her without feeling judged. She listens closely and helps you notice the things hidden underneath what you say. I was able to slow down and notice what was contributing to my overwhelm. Divya’s calm presence and thoughtfulness made all the difference.</blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">Taylor</figcaption>
+</figure>
+<figure class="tq-s tq-s6" style="margin: 0; text-align: center">
+<p aria-hidden="true" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-size: 80px; line-height: 0.6; color: #7D9183">“</p>
+<p style="margin: 22px 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 50, 'WONK' 0; font-style: italic; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.25; color: #4B594D">I shifted my focus to being very mindful of the inner work I needed to do alongside my job search.</p>
+<blockquote style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3F4A44"><p style="margin: 0">I’ve always been a task-oriented person, and my rush to form the best strategy in my pivot meant I wasn’t being intentional and taking my time. Divya’s gentle approach helped me realize how chaotic my thoughts were, even if my words were very self-assured. <br><br>No matter how knowledgeable you may feel about what you need to do next, working with Gentle Pivot will help you identify the root cause of your pivot and help you reorient yourself to it. Working with Divya is more marathon than sprint. You’ll be challenged to view yourself and your goals with a long-term horizon.</p></blockquote>
+<figcaption style="font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: #4F6358">H.A.</figcaption>
+</figure>
+</div>
+<div class="tq-nav">
+<label for="tq6" class="tq-btn tq-p tq-p1" aria-hidden="true">←</label>
+<label for="tq1" class="tq-btn tq-p tq-p2" aria-hidden="true">←</label>
+<label for="tq2" class="tq-btn tq-p tq-p3" aria-hidden="true">←</label>
+<label for="tq3" class="tq-btn tq-p tq-p4" aria-hidden="true">←</label>
+<label for="tq4" class="tq-btn tq-p tq-p5" aria-hidden="true">←</label>
+<label for="tq5" class="tq-btn tq-p tq-p6" aria-hidden="true">←</label>
+<span class="tq-dots"><label for="tq1" class="tq-d tq-d1" aria-hidden="true"></label><label for="tq2" class="tq-d tq-d2" aria-hidden="true"></label><label for="tq3" class="tq-d tq-d3" aria-hidden="true"></label><label for="tq4" class="tq-d tq-d4" aria-hidden="true"></label><label for="tq5" class="tq-d tq-d5" aria-hidden="true"></label><label for="tq6" class="tq-d tq-d6" aria-hidden="true"></label></span>
+<label for="tq2" class="tq-btn tq-n tq-n1" aria-hidden="true">→</label>
+<label for="tq3" class="tq-btn tq-n tq-n2" aria-hidden="true">→</label>
+<label for="tq4" class="tq-btn tq-n tq-n3" aria-hidden="true">→</label>
+<label for="tq5" class="tq-btn tq-n tq-n4" aria-hidden="true">→</label>
+<label for="tq6" class="tq-btn tq-n tq-n5" aria-hidden="true">→</label>
+<label for="tq1" class="tq-btn tq-n tq-n6" aria-hidden="true">→</label>
+</div>
+</div>
+</div>
 </section>
 
 <section id="start" aria-labelledby="start-h">
@@ -280,12 +336,5 @@ addEventListener('scroll',function(){var y=scrollY||0;if(y<120)set(false);else i
 addEventListener('mousemove',function(e){if(e.clientY<90)set(false);});document.addEventListener('focusin',function(e){if(h.contains(e.target))set(false);});})();
 
 </script>
-<script>(function(){if(document.documentElement.className.indexOf('gp-locked')<0)return;var H='c3f4bc91980ece795261282891812c948fd6344f4a60608a0a5809e4a430bf1d';
-var d=document.createElement('div');d.id='gp-lock';d.innerHTML='<form><img src="img/logo-96.png" alt=""><h1>gentle pivot</h1><p>This preview is password protected.</p><label for="gp-pw">Password</label><input id="gp-pw" type="password" autocomplete="current-password" placeholder="password"><button type="submit">enter</button><div class="err" role="alert"></div></form>';
-document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('input'),e=d.querySelector('.err');i.focus();
-function hex(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('')}
-f.addEventListener('submit',function(ev){ev.preventDefault();var v=i.value.trim();
-var done=function(ok){if(ok){try{localStorage.setItem('gp-beta','1')}catch(x){}try{sessionStorage.setItem('gp-beta','1')}catch(x){}document.documentElement.className=document.documentElement.className.replace(' gp-locked','');d.remove();}else{e.textContent='That password didn’t work. Try again.';i.select();}};
-try{crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)).then(function(b){done(hex(b)===H)},function(){done(false)})}catch(x){done(false)}});})();</script>
 </body>
 </html>

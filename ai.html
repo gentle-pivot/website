@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <script>(function(){var h=(location.hash||'').slice(1);if(h.indexOf('go-')!==0)return;var p=h.slice(3).split('--');if(!/^[a-z0-9]+$/.test(p[0]))return;var t=(p[0]==='404'?'404':p[0])+'.html'+(p[1]&&/^[A-Za-z0-9-]+$/.test(p[1])?'#'+p[1]:'');location.replace(t);})();</script>
-<script>(function(){var ok=false;try{ok=localStorage.getItem('gp-beta')==='1';}catch(e){}try{ok=ok||sessionStorage.getItem('gp-beta')==='1';}catch(e){}if(!ok)document.documentElement.className+=' gp-locked';})();</script>
-<style>html.gp-locked body>*:not(#gp-lock){display:none!important}#gp-lock{position:fixed;inset:0;z-index:9999;background:#F6F2EA;display:flex;align-items:center;justify-content:center;padding:24px;font-family:'Atkinson Hyperlegible Next',system-ui,sans-serif;color:#22302B}#gp-lock form{width:100%;max-width:360px;text-align:center}#gp-lock img{width:64px;height:64px}#gp-lock h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:28px;margin:12px 0 6px;color:#4B594D}#gp-lock p{margin:0 0 20px;font-size:15px;color:#56625B}#gp-lock label{position:absolute;left:-9999px}#gp-lock input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:13px 16px;border:1px solid #7D9183;border-radius:2px;background:#FBF8F2;color:#22302B}#gp-lock button{margin-top:12px;width:100%;font:inherit;font-size:15px;letter-spacing:.06em;padding:14px;border:none;border-radius:2px;background:#4B594D;color:#F6F2EA;cursor:pointer;min-height:44px}#gp-lock .err{color:#8A3B2E;font-size:14px;margin-top:10px;min-height:20px}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI policy · Gentle Pivot</title>
 <link rel="icon" href="img/logo-96.png">
@@ -145,12 +143,5 @@ addEventListener('scroll',function(){var y=scrollY||0;if(y<120)set(false);else i
 addEventListener('mousemove',function(e){if(e.clientY<90)set(false);});document.addEventListener('focusin',function(e){if(h.contains(e.target))set(false);});})();
 
 </script>
-<script>(function(){if(document.documentElement.className.indexOf('gp-locked')<0)return;var H='c3f4bc91980ece795261282891812c948fd6344f4a60608a0a5809e4a430bf1d';
-var d=document.createElement('div');d.id='gp-lock';d.innerHTML='<form><img src="img/logo-96.png" alt=""><h1>gentle pivot</h1><p>This preview is password protected.</p><label for="gp-pw">Password</label><input id="gp-pw" type="password" autocomplete="current-password" placeholder="password"><button type="submit">enter</button><div class="err" role="alert"></div></form>';
-document.body.appendChild(d);var f=d.querySelector('form'),i=d.querySelector('input'),e=d.querySelector('.err');i.focus();
-function hex(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('')}
-f.addEventListener('submit',function(ev){ev.preventDefault();var v=i.value.trim();
-var done=function(ok){if(ok){try{localStorage.setItem('gp-beta','1')}catch(x){}try{sessionStorage.setItem('gp-beta','1')}catch(x){}document.documentElement.className=document.documentElement.className.replace(' gp-locked','');d.remove();}else{e.textContent='That password didn’t work. Try again.';i.select();}};
-try{crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)).then(function(b){done(hex(b)===H)},function(){done(false)})}catch(x){done(false)}});})();</script>
 </body>
 </html>
