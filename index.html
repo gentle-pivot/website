@@ -71,7 +71,7 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 @media (max-width:699px){.gp-fbar{flex-direction:column;justify-content:center!important;text-align:center}}
 
 .tq-nav{gap:48px!important;max-width:280px;margin:36px 0 0!important;border-top:1px solid #CDBFA9;padding-top:14px;justify-content:flex-start!important}.tq-c .tq-nav{margin-left:auto!important;margin-right:auto!important;justify-content:center!important}.tq-k{display:none;font-size:14px;letter-spacing:.08em;color:#56625B}#tq1:checked~.tq-nav .tq-k1{display:inline}#tq2:checked~.tq-nav .tq-k2{display:inline}#tq3:checked~.tq-nav .tq-k3{display:inline}#tq4:checked~.tq-nav .tq-k4{display:inline}#tq5:checked~.tq-nav .tq-k5{display:inline}#tq6:checked~.tq-nav .tq-k6{display:inline}.tq-txt{align-items:center;cursor:pointer;font-size:14px;letter-spacing:.08em;color:#4B594D;padding:10px 0}.tq-txt:hover{text-decoration:underline}.tq>input:focus-visible~.tq-nav{outline:2px solid #4B594D;outline-offset:6px;border-radius:4px}.tq-num{display:none}@media (max-width:699px){.tq-num{display:block;margin:10px 0 0;font-size:13px;letter-spacing:.08em;color:#56625B}}
-</style>
+.isy-next:hover{text-decoration:underline}</style>
 <style>a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #4B594D;outline-offset:3px}footer :focus-visible,[style*="background: #4B594D"] :focus-visible{outline-color:#F6F2EA}</style>
 <style>.tq{position:relative}.tq>input{position:absolute;bottom:22px;left:0;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}.tq-slides{display:grid}.tq-s{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .4s ease}#tq1:checked~.tq-slides .tq-s1{visibility:visible;opacity:1}#tq1:checked~.tq-nav .tq-p1,#tq1:checked~.tq-nav .tq-n1{display:flex}#tq1:checked~.tq-nav .tq-d1{background:#4B594D}#tq2:checked~.tq-slides .tq-s2{visibility:visible;opacity:1}#tq2:checked~.tq-nav .tq-p2,#tq2:checked~.tq-nav .tq-n2{display:flex}#tq2:checked~.tq-nav .tq-d2{background:#4B594D}#tq3:checked~.tq-slides .tq-s3{visibility:visible;opacity:1}#tq3:checked~.tq-nav .tq-p3,#tq3:checked~.tq-nav .tq-n3{display:flex}#tq3:checked~.tq-nav .tq-d3{background:#4B594D}#tq4:checked~.tq-slides .tq-s4{visibility:visible;opacity:1}#tq4:checked~.tq-nav .tq-p4,#tq4:checked~.tq-nav .tq-n4{display:flex}#tq4:checked~.tq-nav .tq-d4{background:#4B594D}#tq5:checked~.tq-slides .tq-s5{visibility:visible;opacity:1}#tq5:checked~.tq-nav .tq-p5,#tq5:checked~.tq-nav .tq-n5{display:flex}#tq5:checked~.tq-nav .tq-d5{background:#4B594D}#tq6:checked~.tq-slides .tq-s6{visibility:visible;opacity:1}#tq6:checked~.tq-nav .tq-p6,#tq6:checked~.tq-nav .tq-n6{display:flex}#tq6:checked~.tq-nav .tq-d6{background:#4B594D}.tq-nav{display:flex;align-items:center;gap:28px;margin-top:36px}.tq-c .tq-nav{justify-content:center}.tq-p,.tq-n{display:none}.tq-p{order:1}.tq-dots{display:flex;gap:10px;order:2}.tq-n{order:3}.tq-btn{width:48px;height:48px;box-sizing:border-box;border:1px solid #4B594D;border-radius:50%;align-items:center;justify-content:center;cursor:pointer;color:#4B594D;font-size:20px;line-height:1;background:#F6F2EA}.tq-btn:hover{background:#E7ECE7}.tq-d{width:9px;height:9px;box-sizing:border-box;border-radius:50%;border:1px solid #4B594D;cursor:pointer;background:transparent}.tq>input:focus-visible~.tq-nav .tq-dots{outline:2px solid #4B594D;outline-offset:6px;border-radius:8px}</style>
 </head>
@@ -165,13 +165,9 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 </li>
 </ul>
 </div>
-<div class="isy-ctrl" style="display: flex; align-items: center; justify-content: center; gap: 28px; margin-top: 36px">
+<div class="isy-ctrl" style="display: flex; align-items: center; justify-content: center; max-width: 280px; margin: 36px auto 0; border-top: 1px solid #CDBFA9; padding-top: 14px">
 <p id="car-status" role="status" aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0">Showing cards 1 to 3 of 5</p>
-<button type="button" id="car-prev" aria-label="previous" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #4B594D; background: #F6F2EA; color: #4B594D; font: inherit; font-size: 20px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 1">←</button>
-<div aria-hidden="true" style="display: flex; gap: 10px">
-<span class="car-dot" style="width: 9px; height: 9px; border-radius: 50%; background: transparent; border: 1px solid #4B594D"></span><span class="car-dot" style="width: 9px; height: 9px; border-radius: 50%; background: transparent; border: 1px solid #4B594D"></span><span class="car-dot" style="width: 9px; height: 9px; border-radius: 50%; background: transparent; border: 1px solid #4B594D"></span>
-</div>
-<button type="button" id="car-next" aria-label="next" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #4B594D; background: #F6F2EA; color: #4B594D; font: inherit; font-size: 20px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 1">→</button>
+<button type="button" class="isy-next" aria-label="next card" id="car-next" style="font: inherit; font-size: 14px; letter-spacing: 0.08em; color: #4B594D; background: none; border: 0; padding: 10px 0; cursor: pointer">next →</button>
 </div>
 <p class="gp-hint" aria-hidden="true">swipe for more →</p>
 </div>
@@ -295,9 +291,9 @@ footer input::placeholder{color:rgba(246,242,234,0.65)}
 </div>
 
 <script>
-(function(){var ul=document.getElementById('car-track');if(!ul)return;var i=0,max=2,step=368;var p=document.getElementById('car-prev'),n=document.getElementById('car-next'),d=document.querySelectorAll('.car-dot'),st=document.getElementById('car-status');
-function r(){ul.style.transform='translateX('+(-i*step)+'px)';d.forEach(function(x,k){x.style.background=k===i?'#4B594D':'transparent';});if(st)st.textContent='Showing cards '+(i+1)+' to '+(i+3)+' of 5';}
-p.addEventListener('click',function(){i=i===0?max:i-1;r();});n.addEventListener('click',function(){i=i===max?0:i+1;r();});r();})();
+(function(){var ul=document.getElementById('car-track');if(!ul)return;var i=0,max=2,step=368;var n=document.getElementById('car-next'),st=document.getElementById('car-status');
+function r(){ul.style.transform='translateX('+(-i*step)+'px)';if(st)st.textContent='Showing cards '+(i+1)+' to '+(i+3)+' of 5';}
+n.addEventListener('click',function(){i=i===max?0:i+1;r();});r();})();
 </script>
 <script>
 var TOOLS_URL="https://script.google.com/macros/s/AKfycbyIzq9ISDPOPzRZJFF6fN_0zKaXNHvKCMpEg5nSFi7D1ciivBmmLnrJ_I-OL_WkhJXx/exec";
